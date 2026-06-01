@@ -1,0 +1,327 @@
+[2025-07-24 12:52:39] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:52:39] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:52:49] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:52:49] Parameters: {":search_name":"%seed%",":search_desc":"%seed%",":limit":12,":offset":0}
+[2025-07-24 12:52:56] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:52:56] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:53:03] Login attempt for user: 'admin'
+[2025-07-24 12:53:03] Login DB Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'product_catalog.users' doesn't exist
+[2025-07-24 12:53:03] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:53:03] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:53:07] Login attempt for user: 'admin'
+[2025-07-24 12:53:07] Login DB Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'product_catalog.users' doesn't exist
+[2025-07-24 12:53:07] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:53:07] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:53:12] Login attempt for user: 'admin'
+[2025-07-24 12:53:12] Login DB Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'product_catalog.users' doesn't exist
+[2025-07-24 12:53:12] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:53:12] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:55:26] Attempting to set up database tables...
+[2025-07-24 12:55:26] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:26] Users table is empty. Creating default admin user.
+[2025-07-24 12:55:26] Default admin user created.
+[2025-07-24 12:55:26] Login attempt for user: 'admin'
+[2025-07-24 12:55:26] User 'admin' found in DB. DB Hash: $2y$10$RP5Fq/PyX6kv7tAyvJ2vU.CucQYYNzPVytRlD6net./kPt1YS0vyS
+[2025-07-24 12:55:26] Password verification successful for 'admin'.
+[2025-07-24 12:55:26] Attempting to set up database tables...
+[2025-07-24 12:55:27] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:44] Attempting to set up database tables...
+[2025-07-24 12:55:44] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:44] Attempting to set up database tables...
+[2025-07-24 12:55:44] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:44] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:55:44] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:55:49] Attempting to set up database tables...
+[2025-07-24 12:55:49] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:49] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:55:49] Parameters: {":search_name":"%n%",":search_desc":"%n%",":limit":12,":offset":0}
+[2025-07-24 12:55:55] Attempting to set up database tables...
+[2025-07-24 12:55:55] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:55:55] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:55:55] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:56:36] Attempting to set up database tables...
+[2025-07-24 12:56:36] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:56:36] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:56:36] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:56:46] Attempting to set up database tables...
+[2025-07-24 12:56:46] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:56:46] Login attempt for user: 'admin'
+[2025-07-24 12:56:46] User 'admin' found in DB. DB Hash: $2y$10$RP5Fq/PyX6kv7tAyvJ2vU.CucQYYNzPVytRlD6net./kPt1YS0vyS
+[2025-07-24 12:56:46] Password verification successful for 'admin'.
+[2025-07-24 12:56:46] Attempting to set up database tables...
+[2025-07-24 12:56:46] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:00] Attempting to set up database tables...
+[2025-07-24 12:57:00] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:04] Attempting to set up database tables...
+[2025-07-24 12:57:04] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:04] Attempting to set up database tables...
+[2025-07-24 12:57:04] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:04] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:57:04] Parameters: {":limit":12,":offset":0}
+[2025-07-24 12:57:09] Attempting to set up database tables...
+[2025-07-24 12:57:09] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:09] Login attempt for user: 'admin'
+[2025-07-24 12:57:09] User 'admin' found in DB. DB Hash: $2y$10$qOKCzsJJdApa5o20Zy8FLOQDqHydYlcvbzzQCs2yBLq7L8OAISCoy
+[2025-07-24 12:57:09] Password verification successful for 'admin'.
+[2025-07-24 12:57:09] Attempting to set up database tables...
+[2025-07-24 12:57:09] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:24] Attempting to set up database tables...
+[2025-07-24 12:57:24] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:28] Attempting to set up database tables...
+[2025-07-24 12:57:28] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:28] Attempting to set up database tables...
+[2025-07-24 12:57:28] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 12:57:28] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 12:57:28] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:00:04] Attempting to set up database tables...
+[2025-07-24 13:00:04] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:00:04] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:00:04] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:00:08] Attempting to set up database tables...
+[2025-07-24 13:00:08] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:00:08] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:00:08] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:04:29] Attempting to set up database tables...
+[2025-07-24 13:04:29] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:04:29] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:04:29] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:07:11] Attempting to set up database tables...
+[2025-07-24 13:07:11] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:07:11] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:07:11] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:08:07] Attempting to set up database tables...
+[2025-07-24 13:08:07] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:08:07] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:08:07] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:08:53] Attempting to set up database tables...
+[2025-07-24 13:08:53] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:08:53] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:08:53] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:09:00] Attempting to set up database tables...
+[2025-07-24 13:09:00] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:09:00] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:09:00] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:09:43] Attempting to set up database tables...
+[2025-07-24 13:09:43] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:09:43] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:09:43] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:09:44] Attempting to set up database tables...
+[2025-07-24 13:09:44] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:09:44] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:09:44] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:12:39] Attempting to set up database tables...
+[2025-07-24 13:12:39] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:12:39] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:12:39] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:12:43] Attempting to set up database tables...
+[2025-07-24 13:12:43] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:12:43] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:12:43] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:12:45] Attempting to set up database tables...
+[2025-07-24 13:12:45] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:12:45] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:12:45] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:14:37] Attempting to set up database tables...
+[2025-07-24 13:14:37] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:14:37] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:14:37] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:15:42] Attempting to set up database tables...
+[2025-07-24 13:15:42] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:15:42] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:15:42] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:15:45] Attempting to set up database tables...
+[2025-07-24 13:15:45] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:15:45] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:15:45] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:17:42] Attempting to set up database tables...
+[2025-07-24 13:17:42] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:17:42] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:17:42] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:18:14] Attempting to set up database tables...
+[2025-07-24 13:18:14] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:18:14] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:18:14] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:19:55] Attempting to set up database tables...
+[2025-07-24 13:19:55] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:19:55] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:19:55] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:20:25] Attempting to set up database tables...
+[2025-07-24 13:20:26] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:20:26] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:20:26] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:20:47] Attempting to set up database tables...
+[2025-07-24 13:20:47] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:20:47] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:20:47] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:22:44] Attempting to set up database tables...
+[2025-07-24 13:22:44] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:22:44] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:22:44] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:23:42] Attempting to set up database tables...
+[2025-07-24 13:23:42] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:23:42] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:23:42] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:24:13] Attempting to set up database tables...
+[2025-07-24 13:24:13] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:24:13] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:24:13] Parameters: {":tag0":"cooking",":limit":12,":offset":0}
+[2025-07-24 13:24:20] Attempting to set up database tables...
+[2025-07-24 13:24:20] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:24:20] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:24:20] Parameters: {":tag0":"computer",":limit":12,":offset":0}
+[2025-07-24 13:24:31] Attempting to set up database tables...
+[2025-07-24 13:24:31] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:24:31] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:24:31] Parameters: {":tag0":"comfort",":limit":12,":offset":0}
+[2025-07-24 13:24:42] Attempting to set up database tables...
+[2025-07-24 13:24:42] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:24:42] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:24:42] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:24:45] Attempting to set up database tables...
+[2025-07-24 13:24:45] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:24:45] Login attempt for user: 'admin'
+[2025-07-24 13:24:45] User 'admin' found in DB. DB Hash: $2y$10$qOKCzsJJdApa5o20Zy8FLOQDqHydYlcvbzzQCs2yBLq7L8OAISCoy
+[2025-07-24 13:24:46] Password verification successful for 'admin'.
+[2025-07-24 13:24:46] Attempting to set up database tables...
+[2025-07-24 13:24:46] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:26:36] Attempting to set up database tables...
+[2025-07-24 13:26:36] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:26:54] Attempting to set up database tables...
+[2025-07-24 13:26:54] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:27:01] Attempting to set up database tables...
+[2025-07-24 13:27:01] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:27:01] Attempting to set up database tables...
+[2025-07-24 13:27:01] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:27:01] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:27:01] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:28:06] Attempting to set up database tables...
+[2025-07-24 13:28:06] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:08] Attempting to set up database tables...
+[2025-07-24 13:28:08] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:08] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:28:08] Parameters: {":search_name":"%se%",":search_desc":"%se%",":limit":12,":offset":0}
+[2025-07-24 13:28:08] Attempting to set up database tables...
+[2025-07-24 13:28:08] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:20] Attempting to set up database tables...
+[2025-07-24 13:28:20] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:20] Attempting to set up database tables...
+[2025-07-24 13:28:20] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:20] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:28:20] Parameters: {":search_name":"%stap%",":search_desc":"%stap%",":limit":12,":offset":0}
+[2025-07-24 13:28:20] Attempting to set up database tables...
+[2025-07-24 13:28:20] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:32] Attempting to set up database tables...
+[2025-07-24 13:28:32] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:32] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:28:32] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:28:56] Attempting to set up database tables...
+[2025-07-24 13:28:56] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:28:56] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:28:56] Parameters: {":tag0":"games",":limit":12,":offset":0}
+[2025-07-24 13:29:04] Attempting to set up database tables...
+[2025-07-24 13:29:04] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:29:04] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:29:04] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:30:06] Attempting to set up database tables...
+[2025-07-24 13:30:06] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:30:06] Login attempt for user: 'admin'
+[2025-07-24 13:30:06] User 'admin' found in DB. DB Hash: $2y$10$qOKCzsJJdApa5o20Zy8FLOQDqHydYlcvbzzQCs2yBLq7L8OAISCoy
+[2025-07-24 13:30:06] Password verification successful for 'admin'.
+[2025-07-24 13:30:06] Attempting to set up database tables...
+[2025-07-24 13:30:06] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:30:12] Attempting to set up database tables...
+[2025-07-24 13:30:12] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:30:16] Attempting to set up database tables...
+[2025-07-24 13:30:16] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:31:33] Attempting to set up database tables...
+[2025-07-24 13:31:33] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:31:33] Attempting to set up database tables...
+[2025-07-24 13:31:33] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:31:33] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:31:33] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:33:37] Attempting to set up database tables...
+[2025-07-24 13:33:37] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:33:37] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:33:37] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:35:30] Attempting to set up database tables...
+[2025-07-24 13:35:30] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:35:30] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:35:30] Parameters: {":tag0":"clock",":limit":12,":offset":0}
+[2025-07-24 13:35:35] Attempting to set up database tables...
+[2025-07-24 13:35:35] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:35:35] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:35:35] Parameters: {":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:36:58] Attempting to set up database tables...
+[2025-07-24 13:36:58] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:36:58] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:36:58] Parameters: {":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:26] Attempting to set up database tables...
+[2025-07-24 13:37:26] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:26] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:26] Parameters: {":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:27] Attempting to set up database tables...
+[2025-07-24 13:37:27] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:27] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:27] Parameters: {":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:35] Attempting to set up database tables...
+[2025-07-24 13:37:35] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:35] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:35] Parameters: {":search_name":"%ne%",":search_desc":"%ne%",":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:35] Attempting to set up database tables...
+[2025-07-24 13:37:35] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:41] Attempting to set up database tables...
+[2025-07-24 13:37:41] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:41] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:41] Parameters: {":search_name":"%se%",":search_desc":"%se%",":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:41] Attempting to set up database tables...
+[2025-07-24 13:37:41] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:45] Attempting to set up database tables...
+[2025-07-24 13:37:46] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:46] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) AND (FIND_IN_SET(:tag0, tags)) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:46] Parameters: {":search_name":"%serum%",":search_desc":"%serum%",":tag0":"blender",":limit":12,":offset":0}
+[2025-07-24 13:37:50] Attempting to set up database tables...
+[2025-07-24 13:37:50] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:37:50] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:37:50] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:38:01] Attempting to set up database tables...
+[2025-07-24 13:38:01] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:02] Attempting to set up database tables...
+[2025-07-24 13:38:02] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:02] Attempting to set up database tables...
+[2025-07-24 13:38:02] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:02] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:02] Parameters: {":search_name":"%seedw%",":search_desc":"%seedw%",":limit":12,":offset":0}
+[2025-07-24 13:38:04] Attempting to set up database tables...
+[2025-07-24 13:38:04] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:04] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:04] Parameters: {":search_name":"%serum%",":search_desc":"%serum%",":limit":12,":offset":0}
+[2025-07-24 13:38:25] Attempting to set up database tables...
+[2025-07-24 13:38:25] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:25] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:25] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:38:30] Attempting to set up database tables...
+[2025-07-24 13:38:30] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:30] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:30] Parameters: {":search_name":"%seed%",":search_desc":"%seed%",":limit":12,":offset":0}
+[2025-07-24 13:38:30] Attempting to set up database tables...
+[2025-07-24 13:38:30] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:34] Attempting to set up database tables...
+[2025-07-24 13:38:34] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:34] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:34] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:38:41] Attempting to set up database tables...
+[2025-07-24 13:38:41] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:41] Executing search query. SQL: SELECT * FROM products WHERE 1=1 AND (LOWER(name) LIKE :search_name OR LOWER(description) LIKE :search_desc) ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:41] Parameters: {":search_name":"%seed%",":search_desc":"%seed%",":limit":12,":offset":0}
+[2025-07-24 13:38:44] Attempting to set up database tables...
+[2025-07-24 13:38:44] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:38:44] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:38:44] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:39:12] Attempting to set up database tables...
+[2025-07-24 13:39:12] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:39:12] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:39:12] Parameters: {":limit":12,":offset":0}
+[2025-07-24 13:44:55] Attempting to set up database tables...
+[2025-07-24 13:44:55] Tables 'products', 'ads', 'users', 'saved_filters' created or already exist.
+[2025-07-24 13:44:55] Executing search query. SQL: SELECT * FROM products WHERE 1=1 ORDER BY price ASC LIMIT :limit OFFSET :offset
+[2025-07-24 13:44:55] Parameters: {":limit":12,":offset":0}

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone Model X",
+    "description": "Latest generation smartphone with advanced camera.",
+    "tags": ["electronics", "mobile", "gadget"],
+    "image": "smartphone.jpg",
+    "price": "$699.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Bluetooth Earbuds",
+    "description": "Noise-cancelling earbuds with long battery life.",
+    "tags": ["audio", "wireless", "accessories"],
+    "image": "earbuds.jpg",
+    "price": "$79.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 3,
+    "name": "Men's Cotton T-Shirt",
+    "description": "Comfortable crew neck t-shirt.",
+    "tags": ["fashion", "apparel", "men"],
+    "image": "tshirt.jpg",
+    "price": "$15.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 4,
+    "name": "Non-Stick Frying Pan",
+    "description": "Durable frying pan for everyday cooking.",
+    "tags": ["kitchen", "cookware", "home"],
+    "image": "pan.jpg",
+    "price": "$25.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 5,
+    "name": "Yoga Mat",
+    "description": "Extra thick mat for comfort during exercise.",
+    "tags": ["sports", "fitness", "yoga"],
+    "image": "yogamat.jpg",
+    "price": "$19.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 6,
+    "name": "Laptop Backpack",
+    "description": "Water-resistant backpack with laptop compartment.",
+    "tags": ["bags", "travel", "accessories"],
+    "image": "backpack.jpg",
+    "price": "$45.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 7,
+    "name": "Organic Green Tea",
+    "description": "Premium loose leaf green tea.",
+    "tags": ["grocery", "beverage", "organic"],
+    "image": "greentea.jpg",
+    "price": "$12.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 8,
+    "name": "LED Desk Lamp",
+    "description": "Adjustable brightness desk lamp with USB charging.",
+    "tags": ["lighting", "office", "home"],
+    "image": "lamp.jpg",
+    "price": "$22.80",
+    "online_store": "Temu"
+  },
+  {
+    "id": 9,
+    "name": "Building Blocks Set",
+    "description": "Creative building toy set for kids.",
+    "tags": ["toys", "kids", "educational"],
+    "image": "blocks.jpg",
+    "price": "$29.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 10,
+    "name": "Smartwatch Fitness Tracker",
+    "description": "Tracks steps, heart rate, and sleep.",
+    "tags": ["wearable", "fitness", "electronics"],
+    "image": "smartwatch.jpg",
+    "price": "$55.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 11,
+    "name": "Women's Running Shoes",
+    "description": "Lightweight and breathable athletic shoes.",
+    "tags": ["footwear", "sports", "women"],
+    "image": "runningshoes.jpg",
+    "price": "$65.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 12,
+    "name": "Electric Kettle",
+    "description": "Fast boiling stainless steel kettle.",
+    "tags": ["kitchen", "appliance", "home"],
+    "image": "kettle.jpg",
+    "price": "$30.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 13,
+    "name": "Facial Cleanser",
+    "description": "Gentle cleanser for daily skincare routine.",
+    "tags": ["beauty", "skincare", "personal care"],
+    "image": "cleanser.jpg",
+    "price": "$18.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 14,
+    "name": "Hardcover Novel",
+    "description": "Bestselling fiction book.",
+    "tags": ["books", "fiction", "reading"],
+    "image": "book.jpg",
+    "price": "$24.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 15,
+    "name": "Resistance Bands Set",
+    "description": "Set of 5 exercise bands for strength training.",
+    "tags": ["fitness", "gym", "accessories"],
+    "image": "bands.jpg",
+    "price": "$14.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 16,
+    "name": "Wall Clock",
+    "description": "Modern minimalist design wall clock.",
+    "tags": ["home decor", "clock", "interior"],
+    "image": "clock.jpg",
+    "price": "$20.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 17,
+    "name": "Portable Bluetooth Speaker",
+    "description": "Waterproof speaker for outdoor use.",
+    "tags": ["audio", "portable", "electronics"],
+    "image": "speaker.jpg",
+    "price": "$35.75",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 18,
+    "name": "Travel Mug",
+    "description": "Insulated stainless steel mug for hot/cold drinks.",
+    "tags": ["drinkware", "travel", "kitchen"],
+    "image": "mug.jpg",
+    "price": "$16.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 19,
+    "name": "Gaming Mouse",
+    "description": "High DPI ergonomic gaming mouse.",
+    "tags": ["gaming", "pc", "accessories"],
+    "image": "mouse.jpg",
+    "price": "$40.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 20,
+    "name": "Sunglasses",
+    "description": "UV protection classic style sunglasses.",
+    "tags": ["fashion", "accessories", "eyewear"],
+    "image": "sunglasses.jpg",
+    "price": "$21.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 21,
+    "name": "Air Fryer",
+    "description": "Compact air fryer for healthier cooking.",
+    "tags": ["kitchen", "appliance", "cooking"],
+    "image": "airfryer.jpg",
+    "price": "$89.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 22,
+    "name": "Scented Candle",
+    "description": "Lavender scented soy wax candle.",
+    "tags": ["home decor", "fragrance", "relaxation"],
+    "image": "candle.jpg",
+    "price": "$12.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 23,
+    "name": "Dumbbell Set",
+    "description": "Adjustable dumbbell set for home workouts.",
+    "tags": ["fitness", "strength", "gym"],
+    "image": "dumbbells.jpg",
+    "price": "$75.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 24,
+    "name": "Baby Diapers",
+    "description": "Pack of disposable diapers for infants.",
+    "tags": ["baby", "diapers", "parenting"],
+    "image": "diape$jpg",
+    "price": "$28.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 25,
+    "name": "Sketchbook",
+    "description": "A5 size sketchbook for drawing.",
+    "tags": ["art supplies", "stationery", "drawing"],
+    "image": "sketchbook.jpg",
+    "price": "$9.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 26,
+    "name": "Beard Oil",
+    "description": "Nourishing oil for beard grooming.",
+    "tags": ["grooming", "men", "personal care"],
+    "image": "beardoil.jpg",
+    "price": "$15.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 27,
+    "name": "Digital Camera",
+    "description": "Compact point-and-shoot digital camera.",
+    "tags": ["electronics", "photography", "camera"],
+    "image": "camera.jpg",
+    "price": "$250.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 28,
+    "name": "Garden Hose",
+    "description": "Expandable and flexible garden hose.",
+    "tags": ["gardening", "outdoor", "tools"],
+    "image": "hose.jpg",
+    "price": "$32.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 29,
+    "name": "Throw Pillow",
+    "description": "Decorative cushion for sofa or bed.",
+    "tags": ["home decor", "textile", "living room"],
+    "image": "pillow.jpg",
+    "price": "$17.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 30,
+    "name": "Hair Dryer",
+    "description": "Ionic hair dryer for fast drying.",
+    "tags": ["beauty", "hair care", "appliance"],
+    "image": "hairdryer.jpg",
+    "price": "$45.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 31,
+    "name": "Board Game",
+    "description": "Strategy board game for family fun.",
+    "tags": ["toys", "games", "family"],
+    "image": "boardgame.jpg",
+    "price": "$33.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 32,
+    "name": "USB Flash Drive",
+    "description": "128GB USB 3.0 flash drive.",
+    "tags": ["storage", "electronics", "computer"],
+    "image": "usbdrive.jpg",
+    "price": "$19.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 33,
+    "name": "Coffee Maker",
+    "description": "Drip coffee maker with programmable timer.",
+    "tags": ["kitchen", "appliance", "coffee"],
+    "image": "coffeemaker.jpg",
+    "price": "$55.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 34,
+    "name": "Picture Frame",
+    "description": "Wooden picture frame for 5x7 photos.",
+    "tags": ["home decor", "photo", "frame"],
+    "image": "frame.jpg",
+    "price": "$14.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 35,
+    "name": "Lipstick",
+    "description": "Matte finish long-lasting lipstick.",
+    "tags": ["beauty", "makeup", "cosmetics"],
+    "image": "lipstick.jpg",
+    "price": "$12.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 36,
+    "name": "Dog Leash",
+    "description": "Durable nylon retractable dog leash.",
+    "tags": ["pet supplies", "dog", "accessories"],
+    "image": "leash.jpg",
+    "price": "$13.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 37,
+    "name": "External Hard Drive",
+    "description": "2TB portable external hard drive.",
+    "tags": ["storage", "electronics", "backup"],
+    "image": "hdd.jpg",
+    "price": "$70.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 38,
+    "name": "Bath Towel Set",
+    "description": "Soft cotton bath towel set (2 pieces).",
+    "tags": ["bathroom", "textile", "home"],
+    "image": "towels.jpg",
+    "price": "$24.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 39,
+    "name": "Wrist Watch",
+    "description": "Classic analog quartz wrist watch.",
+    "tags": ["fashion", "accessories", "watch"],
+    "image": "watch.jpg",
+    "price": "$85.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 40,
+    "name": "Blender",
+    "description": "Countertop blender for smoothies and shakes.",
+    "tags": ["kitchen", "appliance", "blender"],
+    "image": "blender.jpg",
+    "price": "$49.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 41,
+    "name": "Sunscreen SPF 50",
+    "description": "Broad-spectrum sun protection lotion.",
+    "tags": ["skincare", "sun care", "beauty"],
+    "image": "sunscreen.jpg",
+    "price": "$16.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 42,
+    "name": "Notebook and Pen Set",
+    "description": "Journal notebook with a matching ballpoint pen.",
+    "tags": ["stationery", "office", "writing"],
+    "image": "notebook.jpg",
+    "price": "$11.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 43,
+    "name": "Hiking Boots",
+    "description": "Waterproof boots for outdoor trails.",
+    "tags": ["footwear", "outdoor", "hiking"],
+    "image": "boots.jpg",
+    "price": "$95.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 44,
+    "name": "Webcam",
+    "description": "Full HD webcam for video conferencing.",
+    "tags": ["electronics", "computer", "accessories"],
+    "image": "webcam.jpg",
+    "price": "$38.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 45,
+    "name": "Protein Powder",
+    "description": "Whey protein powder for muscle recovery.",
+    "tags": ["supplements", "fitness", "nutrition"],
+    "image": "protein.jpg",
+    "price": "$42.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 46,
+    "name": "Jeans",
+    "description": "Men's slim fit denim jeans.",
+    "tags": ["fashion", "apparel", "denim"],
+    "image": "jeans.jpg",
+    "price": "$49.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 47,
+    "name": "Knife Set",
+    "description": "Kitchen knife block set with sharpener.",
+    "tags": ["kitchen", "cutlery", "tools"],
+    "image": "knives.jpg",
+    "price": "$65.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 48,
+    "name": "Wall Art Canvas",
+    "description": "Abstract canvas print for wall decoration.",
+    "tags": ["home decor", "art", "wall"],
+    "image": "canvas.jpg",
+    "price": "$50.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 49,
+    "name": "Electric Toothbrush",
+    "description": "Rechargeable sonic electric toothbrush.",
+    "tags": ["personal care", "oral hygiene", "beauty"],
+    "image": "toothbrush.jpg",
+    "price": "$39.95",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 50,
+    "name": "Kids Scooter",
+    "description": "3-wheel foldable scooter for children.",
+    "tags": ["toys", "outdoor", "kids"],
+    "image": "scooter.jpg",
+    "price": "$48.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 51,
+    "name": "Gaming Keyboard",
+    "description": "Mechanical keyboard with RGB backlighting.",
+    "tags": ["gaming", "pc", "accessories"],
+    "image": "keyboard.jpg",
+    "price": "$60.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 52,
+    "name": "Hand Sanitizer",
+    "description": "Alcohol-based gel hand sanitizer.",
+    "tags": ["health", "hygiene", "personal care"],
+    "image": "sanitizer.jpg",
+    "price": "$5.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 53,
+    "name": "Wireless Charger",
+    "description": "Qi-certified fast wireless charging pad.",
+    "tags": ["electronics", "mobile", "accessories"],
+    "image": "charger.jpg",
+    "price": "$25.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 54,
+    "name": "Bed Sheet Set",
+    "description": "Microfiber queen size bed sheet set.",
+    "tags": ["bedding", "home", "textile"],
+    "image": "sheets.jpg",
+    "price": "$32.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 55,
+    "name": "Cat Food",
+    "description": "Dry cat food, chicken flavor.",
+    "tags": ["pet supplies", "cat", "food"],
+    "image": "catfood.jpg",
+    "price": "$18.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 56,
+    "name": "Tool Kit",
+    "description": "Basic home repair tool kit.",
+    "tags": ["tools", "diy", "home improvement"],
+    "image": "toolkit.jpg",
+    "price": "$40.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 57,
+    "name": "Air Purifier",
+    "description": "HEPA filter air purifier for small rooms.",
+    "tags": ["home", "appliance", "health"],
+    "image": "purifier.jpg",
+    "price": "$99.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 58,
+    "name": "Shampoo",
+    "description": "Moisturizing shampoo for dry hair.",
+    "tags": ["hair care", "beauty", "personal care"],
+    "image": "shampoo.jpg",
+    "price": "$10.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 59,
+    "name": "Monitor Stand",
+    "description": "Ergonomic monitor stand riser.",
+    "tags": ["office", "accessories", "ergonomics"],
+    "image": "monitorstand.jpg",
+    "price": "$28.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 60,
+    "name": "Jigsaw Puzzle",
+    "description": "1000-piece landscape jigsaw puzzle.",
+    "tags": ["toys", "puzzles", "games"],
+    "image": "puzzle.jpg",
+    "price": "$19.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 61,
+    "name": "Suitcase",
+    "description": "Hard-shell spinner luggage (carry-on size).",
+    "tags": ["travel", "luggage", "bags"],
+    "image": "suitcase.jpg",
+    "price": "$75.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 62,
+    "name": "Food Storage Containers",
+    "description": "Set of airtight plastic food containe$",
+    "tags": ["kitchen", "storage", "home"],
+    "image": "containe$jpg",
+    "price": "$26.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 63,
+    "name": "Winter Scarf",
+    "description": "Warm knitted scarf for cold weather.",
+    "tags": ["fashion", "accessories", "winter"],
+    "image": "scarf.jpg",
+    "price": "$18.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 64,
+    "name": "Digital Scale",
+    "description": "Bathroom scale for weight measurement.",
+    "tags": ["health", "fitness", "home"],
+    "image": "scale.jpg",
+    "price": "$22.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 65,
+    "name": "Indoor Plant Pot",
+    "description": "Ceramic pot for small house plants.",
+    "tags": ["gardening", "home decor", "plant"],
+    "image": "pot.jpg",
+    "price": "$15.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 66,
+    "name": "Mouse Pad",
+    "description": "Extended gaming mouse pad.",
+    "tags": ["pc", "accessories", "gaming"],
+    "image": "mousepad.jpg",
+    "price": "$12.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 67,
+    "name": "Foundation Makeup",
+    "description": "Liquid foundation with medium coverage.",
+    "tags": ["beauty", "makeup", "cosmetics"],
+    "image": "foundation.jpg",
+    "price": "$28.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 68,
+    "name": "Guitar Stand",
+    "description": "Folding A-frame stand for acoustic/electric guita$",
+    "tags": ["music", "accessories", "guitar"],
+    "image": "guitarstand.jpg",
+    "price": "$16.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 69,
+    "name": "HDMI Cable",
+    "description": "High-speed HDMI cable (6 feet).",
+    "tags": ["electronics", "accessories", "tv"],
+    "image": "hdmi.jpg",
+    "price": "$9.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 70,
+    "name": "Jump Rope",
+    "description": "Adjustable speed jump rope for cardio.",
+    "tags": ["fitness", "cardio", "sports"],
+    "image": "jumprope.jpg",
+    "price": "$11.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 71,
+    "name": "Sweatshirt Hoodie",
+    "description": "Pullover fleece hoodie for men/women.",
+    "tags": ["fashion", "apparel", "casual"],
+    "image": "hoodie.jpg",
+    "price": "$35.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 72,
+    "name": "Cutting Board Set",
+    "description": "Set of 3 bamboo cutting boards.",
+    "tags": ["kitchen", "tools", "cookware"],
+    "image": "cuttingboard.jpg",
+    "price": "$21.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 73,
+    "name": "Essential Oil Diffuser",
+    "description": "Ultrasonic aroma diffuser with LED lights.",
+    "tags": ["home", "aromatherapy", "health"],
+    "image": "diffuser.jpg",
+    "price": "$29.95",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 74,
+    "name": "Children's Book",
+    "description": "Illustrated story book for young reade$",
+    "tags": ["books", "kids", "education"],
+    "image": "kidsbook.jpg",
+    "price": "$10.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 75,
+    "name": "Hair Straightener",
+    "description": "Ceramic flat iron hair straightener.",
+    "tags": ["beauty", "hair care", "appliance"],
+    "image": "straightener.jpg",
+    "price": "$42.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 76,
+    "name": "Car Phone Mount",
+    "description": "Dashboard/windshield phone holder for car.",
+    "tags": ["automotive", "accessories", "mobile"],
+    "image": "phonemount.jpg",
+    "price": "$14.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 77,
+    "name": "Sleeping Bag",
+    "description": "Lightweight sleeping bag for camping.",
+    "tags": ["outdoor", "camping", "gear"],
+    "image": "sleepingbag.jpg",
+    "price": "$55.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 78,
+    "name": "Ring Light",
+    "description": "LED ring light with tripod stand for streaming/selfies.",
+    "tags": ["electronics", "photography", "accessories"],
+    "image": "ringlight.jpg",
+    "price": "$33.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 79,
+    "name": "Office Chair",
+    "description": "Ergonomic mesh office chair with lumbar support.",
+    "tags": ["furniture", "office", "ergonomics"],
+    "image": "officechair.jpg",
+    "price": "$150.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 80,
+    "name": "Water Bottle",
+    "description": "Reusable stainless steel insulated water bottle.",
+    "tags": ["drinkware", "fitness", "reusable"],
+    "image": "waterbottle.jpg",
+    "price": "$19.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 81,
+    "name": "Formal Shirt",
+    "description": "Men's long sleeve formal dress shirt.",
+    "tags": ["fashion", "apparel", "formal"],
+    "image": "formalshirt.jpg",
+    "price": "$30.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 82,
+    "name": "Toaster",
+    "description": "2-slice toaster with wide slots.",
+    "tags": ["kitchen", "appliance", "breakfast"],
+    "image": "toaster.jpg",
+    "price": "$28.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 83,
+    "name": "Body Lotion",
+    "description": "Hydrating body lotion for dry skin.",
+    "tags": ["skincare", "beauty", "personal care"],
+    "image": "lotion.jpg",
+    "price": "$14.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 84,
+    "name": "Power Bank",
+    "description": "10000mAh portable power bank charger.",
+    "tags": ["electronics", "mobile", "accessories"],
+    "image": "powerbank.jpg",
+    "price": "$29.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 85,
+    "name": "Fleece Blanket",
+    "description": "Soft plush fleece throw blanket.",
+    "tags": ["home", "bedding", "textile"],
+    "image": "blanket.jpg",
+    "price": "$25.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 86,
+    "name": "Cookbook",
+    "description": "Collection of easy weeknight recipes.",
+    "tags": ["books", "cooking", "recipes"],
+    "image": "cookbook.jpg",
+    "price": "$22.95",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 87,
+    "name": "Alarm Clock",
+    "description": "Digital alarm clock with sunrise simulation.",
+    "tags": ["home", "electronics", "bedroom"],
+    "image": "alarmclock.jpg",
+    "price": "$31.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 88,
+    "name": "Pet Bed",
+    "description": "Comfortable cushion bed for dogs/cats.",
+    "tags": ["pet supplies", "dog", "cat"],
+    "image": "petbed.jpg",
+    "price": "$27.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 89,
+    "name": "Steamer Iron",
+    "description": "Handheld garment steamer for clothes.",
+    "tags": ["home", "appliance", "laundry"],
+    "image": "steamer.jpg",
+    "price": "$36.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 90,
+    "name": "Wall Shelf",
+    "description": "Floating wall shelf for display.",
+    "tags": ["home decor", "furniture", "storage"],
+    "image": "shelf.jpg",
+    "price": "$23.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 91,
+    "name": "Printer",
+    "description": "All-in-one wireless inkjet printer.",
+    "tags": ["electronics", "office", "printer"],
+    "image": "printer.jpg",
+    "price": "$120.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 92,
+    "name": "Action Figure",
+    "description": "Collectible superhero action figure.",
+    "tags": ["toys", "collectibles", "kids"],
+    "image": "actionfigure.jpg",
+    "price": "$15.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 93,
+    "name": "Belt",
+    "description": "Leather belt for men.",
+    "tags": ["fashion", "accessories", "men"],
+    "image": "belt.jpg",
+    "price": "$24.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 94,
+    "name": "Mixing Bowls Set",
+    "description": "Stainless steel mixing bowls with lids.",
+    "tags": ["kitchen", "cookware", "baking"],
+    "image": "bowls.jpg",
+    "price": "$30.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 95,
+    "name": "Mascara",
+    "description": "Volumizing and lengthening mascara.",
+    "tags": ["beauty", "makeup", "eyes"],
+    "image": "mascara.jpg",
+    "price": "$11.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 96,
+    "name": "Headphones Stand",
+    "description": "Universal headset holder hanger.",
+    "tags": ["accessories", "audio", "gaming"],
+    "image": "headphonestand.jpg",
+    "price": "$13.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 97,
+    "name": "Plant Seeds",
+    "description": "Packet of assorted vegetable seeds.",
+    "tags": ["gardening", "seeds", "outdoor"],
+    "image": "seeds.jpg",
+    "price": "$8.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 98,
+    "name": "First Aid Kit",
+    "description": "Compact first aid kit for home or travel.",
+    "tags": ["health", "safety", "emergency"],
+    "image": "firstaid.jpg",
+    "price": "$20.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 99,
+    "name": "Projector",
+    "description": "Mini portable LED projector for home cinema.",
+    "tags": ["electronics", "home theater", "entertainment"],
+    "image": "projector.jpg",
+    "price": "$110.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 100,
+    "name": "Soccer Ball",
+    "description": "Official size 5 soccer ball.",
+    "tags": ["sports", "soccer", "outdoor"],
+    "image": "soccerball.jpg",
+    "price": "$18.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 101,
+    "name": "Women's Handbag",
+    "description": "Stylish tote bag for everyday use.",
+    "tags": ["fashion", "bags", "women"],
+    "image": "handbag.jpg",
+    "price": "$55.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 102,
+    "name": "Spice Rack Organizer",
+    "description": "Wall-mounted or countertop spice rack.",
+    "tags": ["kitchen", "storage", "organization"],
+    "image": "spicerack.jpg",
+    "price": "$22.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 103,
+    "name": "Face Mask (Sheet)",
+    "description": "Hydrating sheet masks variety pack.",
+    "tags": ["skincare", "beauty", "masks"],
+    "image": "sheetmask.jpg",
+    "price": "$15.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 104,
+    "name": "Curtains",
+    "description": "Blackout curtains for bedroom (2 panels).",
+    "tags": ["home decor", "window", "textile"],
+    "image": "curtains.jpg",
+    "price": "$38.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 105,
+    "name": "Bicycle Lock",
+    "description": "Heavy-duty U-lock for bike security.",
+    "tags": ["cycling", "accessories", "security"],
+    "image": "bikelock.jpg",
+    "price": "$26.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 106,
+    "name": "Ethernet Cable",
+    "description": "Cat 6 ethernet network cable (50 ft).",
+    "tags": ["electronics", "networking", "computer"],
+    "image": "ethernet.jpg",
+    "price": "$14.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 107,
+    "name": "Art Easel",
+    "description": "Adjustable wooden art easel for painting.",
+    "tags": ["art supplies", "painting", "studio"],
+    "image": "easel.jpg",
+    "price": "$45.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 108,
+    "name": "Tie",
+    "description": "Silk necktie for men's formal wear.",
+    "tags": ["fashion", "accessories", "men"],
+    "image": "tie.jpg",
+    "price": "$19.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 109,
+    "name": "Microwave Oven",
+    "description": "Countertop microwave oven with turntable.",
+    "tags": ["kitchen", "appliance", "cooking"],
+    "image": "microwave.jpg",
+    "price": "$95.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 110,
+    "name": "Baby Monitor",
+    "description": "Video baby monitor with night vision.",
+    "tags": ["baby", "safety", "electronics"],
+    "image": "babymonitor.jpg",
+    "price": "$70.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 111,
+    "name": "Trash Can",
+    "description": "Stainless steel step trash can for kitchen.",
+    "tags": ["home", "kitchen", "waste"],
+    "image": "trashcan.jpg",
+    "price": "$42.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 112,
+    "name": "Makeup Brushes Set",
+    "description": "Professional makeup brush collection.",
+    "tags": ["beauty", "makeup", "tools"],
+    "image": "brushes.jpg",
+    "price": "$24.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 113,
+    "name": "Hammock",
+    "description": "Portable double hammock for camping/backyard.",
+    "tags": ["outdoor", "camping", "relaxation"],
+    "image": "hammock.jpg",
+    "price": "$35.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 114,
+    "name": "Sewing Machine",
+    "description": "Basic portable sewing machine for beginne$",
+    "tags": ["crafts", "sewing", "hobby"],
+    "image": "sewingmachine.jpg",
+    "price": "$130.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 115,
+    "name": "Humidifier",
+    "description": "Cool mist humidifier for bedroom.",
+    "tags": ["home", "appliance", "health"],
+    "image": "humidifier.jpg",
+    "price": "$39.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 116,
+    "name": "Socks",
+    "description": "Pack of cotton ankle socks.",
+    "tags": ["fashion", "apparel", "basics"],
+    "image": "socks.jpg",
+    "price": "$12.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 117,
+    "name": "Measuring Cups & Spoons",
+    "description": "Set of stainless steel measuring tools.",
+    "tags": ["kitchen", "baking", "tools"],
+    "image": "measuring.jpg",
+    "price": "$16.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 118,
+    "name": "Conditioner",
+    "description": "Volumizing conditioner for fine hair.",
+    "tags": ["hair care", "beauty", "personal care"],
+    "image": "conditioner.jpg",
+    "price": "$10.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 119,
+    "name": "Gaming Headset",
+    "description": "Over-ear gaming headset with microphone.",
+    "tags": ["gaming", "audio", "accessories"],
+    "image": "headset.jpg",
+    "price": "$55.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 120,
+    "name": "Plush Toy",
+    "description": "Soft cuddly teddy bear plush toy.",
+    "tags": ["toys", "kids", "plush"],
+    "image": "teddybear.jpg",
+    "price": "$18.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 121,
+    "name": "Laptop Stand",
+    "description": "Adjustable ergonomic laptop stand.",
+    "tags": ["office", "accessories", "ergonomics"],
+    "image": "laptopstand.jpg",
+    "price": "$30.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 122,
+    "name": "Shoe Rack",
+    "description": "Multi-tier shoe rack organizer.",
+    "tags": ["home", "storage", "furniture"],
+    "image": "shoerack.jpg",
+    "price": "$28.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 123,
+    "name": "Nail Polish Set",
+    "description": "Collection of assorted color nail polishes.",
+    "tags": ["beauty", "nails", "cosmetics"],
+    "image": "nailpolish.jpg",
+    "price": "$21.95",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 124,
+    "name": "Document Scanner",
+    "description": "Portable document and photo scanner.",
+    "tags": ["electronics", "office", "scanner"],
+    "image": "scanner.jpg",
+    "price": "$85.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 125,
+    "name": "Tent",
+    "description": "2-person dome tent for camping.",
+    "tags": ["outdoor", "camping", "gear"],
+    "image": "tent.jpg",
+    "price": "$65.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 126,
+    "name": "Area Rug",
+    "description": "Modern geometric pattern area rug.",
+    "tags": ["home decor", "rug", "living room"],
+    "image": "rug.jpg",
+    "price": "$70.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 127,
+    "name": "Food Processor",
+    "description": "Multi-function food processor and chopper.",
+    "tags": ["kitchen", "appliance", "cooking"],
+    "image": "foodprocessor.jpg",
+    "price": "$60.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 128,
+    "name": "Wallet",
+    "description": "Men's bifold leather wallet.",
+    "tags": ["fashion", "accessories", "men"],
+    "image": "wallet.jpg",
+    "price": "$22.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 129,
+    "name": "Electric Shaver",
+    "description": "Rechargeable wet/dry electric shaver.",
+    "tags": ["grooming", "men", "personal care"],
+    "image": "shaver.jpg",
+    "price": "$58.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 130,
+    "name": "Coloring Book Set",
+    "description": "Adult coloring book with colored pencils.",
+    "tags": ["art supplies", "hobby", "relaxation"],
+    "image": "coloringbook.jpg",
+    "price": "$17.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 131,
+    "name": "Security Camera",
+    "description": "Wireless indoor security camera with app.",
+    "tags": ["security", "home", "electronics"],
+    "image": "securitycam.jpg",
+    "price": "$49.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 132,
+    "name": "Basketball Hoop (Mini)",
+    "description": "Over-the-door mini basketball hoop.",
+    "tags": ["sports", "toys", "indoor"],
+    "image": "minibasket.jpg",
+    "price": "$25.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 133,
+    "name": "Laptop Sleeve",
+    "description": "Neoprene protective sleeve for 15-inch laptop.",
+    "tags": ["accessories", "laptop", "protection"],
+    "image": "laptopsleeve.jpg",
+    "price": "$15.95",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 134,
+    "name": "Baking Sheet Set",
+    "description": "Non-stick cookie sheet baking pan set.",
+    "tags": ["kitchen", "baking", "cookware"],
+    "image": "bakingsheet.jpg",
+    "price": "$23.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 135,
+    "name": "Eye Cream",
+    "description": "Anti-aging eye cream for dark circles.",
+    "tags": ["skincare", "beauty", "eyes"],
+    "image": "eyecream.jpg",
+    "price": "$20.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 136,
+    "name": "Tripod",
+    "description": "Lightweight aluminum tripod for cameras/phones.",
+    "tags": ["photography", "accessories", "mobile"],
+    "image": "tripod.jpg",
+    "price": "$29.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 137,
+    "name": "Gardening Gloves",
+    "description": "Durable gloves for gardening tasks.",
+    "tags": ["gardening", "tools", "protection"],
+    "image": "gloves.jpg",
+    "price": "$10.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 138,
+    "name": "Whiteboard",
+    "description": "Magnetic dry erase board for office/home.",
+    "tags": ["office", "supplies", "organization"],
+    "image": "whiteboard.jpg",
+    "price": "$33.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 139,
+    "name": "Tablet",
+    "description": "10-inch Android tablet with WiFi.",
+    "tags": ["electronics", "tablet", "mobile"],
+    "image": "tablet.jpg",
+    "price": "$150.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 140,
+    "name": "Tennis Racket",
+    "description": "Beginner level tennis racket.",
+    "tags": ["sports", "tennis", "gear"],
+    "image": "racket.jpg",
+    "price": "$40.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 141,
+    "name": "Women's Dress",
+    "description": "Casual floral print summer dress.",
+    "tags": ["fashion", "apparel", "women"],
+    "image": "dress.jpg",
+    "price": "$45.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 142,
+    "name": "Can Opener",
+    "description": "Manual stainless steel can opener.",
+    "tags": ["kitchen", "tools", "utensils"],
+    "image": "canopener.jpg",
+    "price": "$11.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 143,
+    "name": "Hair Mask",
+    "description": "Deep conditioning hair treatment mask.",
+    "tags": ["hair care", "beauty", "treatment"],
+    "image": "hairmask.jpg",
+    "price": "$18.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 144,
+    "name": "Desk Organizer",
+    "description": "Mesh desk organizer for office supplies.",
+    "tags": ["office", "storage", "organization"],
+    "image": "deskorganizer.jpg",
+    "price": "$19.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 145,
+    "name": "Dog Toy Set",
+    "description": "Assortment of chew toys for dogs.",
+    "tags": ["pet supplies", "dog", "toys"],
+    "image": "dogtoys.jpg",
+    "price": "$14.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 146,
+    "name": "Vacuum Cleaner",
+    "description": "Lightweight stick vacuum cleaner.",
+    "tags": ["home", "appliance", "cleaning"],
+    "image": "vacuum.jpg",
+    "price": "$120.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 147,
+    "name": "Bath Bomb Set",
+    "description": "Set of colorful fizzy bath bombs.",
+    "tags": ["bathroom", "beauty", "relaxation"],
+    "image": "bathbombs.jpg",
+    "price": "$16.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 148,
+    "name": "Binoculars",
+    "description": "Compact binoculars for bird watching/hiking.",
+    "tags": ["outdoor", "optics", "hiking"],
+    "image": "binocula$jpg",
+    "price": "$38.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 149,
+    "name": "USB Hub",
+    "description": "4-port USB 3.0 data hub.",
+    "tags": ["electronics", "computer", "accessories"],
+    "image": "usbhub.jpg",
+    "price": "$15.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 150,
+    "name": "Remote Control Car",
+    "description": "Off-road RC car toy.",
+    "tags": ["toys", "remote control", "kids"],
+    "image": "rccar.jpg",
+    "price": "$35.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 151,
+    "name": "Beanie Hat",
+    "description": "Warm knit beanie for winter.",
+    "tags": ["fashion", "accessories", "winter"],
+    "image": "beanie.jpg",
+    "price": "$13.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 152,
+    "name": "Coffee Grinder",
+    "description": "Electric blade coffee grinder.",
+    "tags": ["kitchen", "appliance", "coffee"],
+    "image": "grinder.jpg",
+    "price": "$24.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 153,
+    "name": "Serum",
+    "description": "Vitamin C face serum for brightening skin.",
+    "tags": ["skincare", "beauty", "serum"],
+    "image": "serum.jpg",
+    "price": "$25.50",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 154,
+    "name": "Paper Shredder",
+    "description": "Cross-cut paper shredder for home office.",
+    "tags": ["office", "security", "shredder"],
+    "image": "shredder.jpg",
+    "price": "$50.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 155,
+    "name": "Fishing Rod Combo",
+    "description": "Telescopic fishing rod and reel combo.",
+    "tags": ["sports", "fishing", "outdoor"],
+    "image": "fishingrod.jpg",
+    "price": "$55.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 156,
+    "name": "Shower Curtain",
+    "description": "Waterproof fabric shower curtain with hooks.",
+    "tags": ["bathroom", "home decor", "textile"],
+    "image": "showercurtain.jpg",
+    "price": "$18.95",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 157,
+    "name": "Electric Hand Mixer",
+    "description": "5-speed electric hand mixer with beate$",
+    "tags": ["kitchen", "appliance", "baking"],
+    "image": "handmixer.jpg",
+    "price": "$26.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 158,
+    "name": "Pajama Set",
+    "description": "Comfortable cotton pajama set.",
+    "tags": ["fashion", "sleepwear", "apparel"],
+    "image": "pajamas.jpg",
+    "price": "$32.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 159,
+    "name": "Label Maker",
+    "description": "Handheld label maker machine.",
+    "tags": ["office", "organization", "supplies"],
+    "image": "labelmaker.jpg",
+    "price": "$40.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 160,
+    "name": "Craft Kit for Kids",
+    "description": "DIY arts and crafts supply kit.",
+    "tags": ["toys", "crafts", "kids"],
+    "image": "craftkit.jpg",
+    "price": "$22.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 161,
+    "name": "Drone (Mini)",
+    "description": "Mini drone with camera for beginne$",
+    "tags": ["electronics", "drone", "toys"],
+    "image": "minidrone.jpg",
+    "price": "$65.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 162,
+    "name": "Bird Feeder",
+    "description": "Hanging bird feeder for outdoor garden.",
+    "tags": ["gardening", "outdoor", "birds"],
+    "image": "birdfeeder.jpg",
+    "price": "$19.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 163,
+    "name": "Eyeshadow Palette",
+    "description": "Palette with neutral eyeshadow shades.",
+    "tags": ["beauty", "makeup", "eyes"],
+    "image": "eyeshadow.jpg",
+    "price": "$28.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 164,
+    "name": "Slow Cooker",
+    "description": "Programmable slow cooker (6-quart).",
+    "tags": ["kitchen", "appliance", "cooking"],
+    "image": "slowcooker.jpg",
+    "price": "$55.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 165,
+    "name": "Beach Towel",
+    "description": "Large quick-dry microfiber beach towel.",
+    "tags": ["beach", "towel", "travel"],
+    "image": "beachtowel.jpg",
+    "price": "$20.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 166,
+    "name": "Router",
+    "description": "Dual-band WiFi router for home network.",
+    "tags": ["electronics", "networking", "internet"],
+    "image": "router.jpg",
+    "price": "$75.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 167,
+    "name": "Stuffed Animal Net",
+    "description": "Hammock net for storing plush toys.",
+    "tags": ["kids", "storage", "organization"],
+    "image": "toynet.jpg",
+    "price": "$14.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 168,
+    "name": "Umbrella",
+    "description": "Compact travel umbrella with automatic open/close.",
+    "tags": ["accessories", "travel", "weather"],
+    "image": "umbrella.jpg",
+    "price": "$17.95",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 169,
+    "name": "Utensil Set",
+    "description": "Nylon kitchen utensil cooking set.",
+    "tags": ["kitchen", "tools", "cookware"],
+    "image": "utensils.jpg",
+    "price": "$29.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 170,
+    "name": "Curling Iron",
+    "description": "Ceramic barrel curling iron wand.",
+    "tags": ["beauty", "hair care", "appliance"],
+    "image": "curlingiron.jpg",
+    "price": "$33.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 171,
+    "name": "File Folders",
+    "description": "Manila file folders (letter size, 100 pack).",
+    "tags": ["office", "supplies", "organization"],
+    "image": "folde$jpg",
+    "price": "$15.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 172,
+    "name": "Camping Chair",
+    "description": "Foldable portable chair for outdoor use.",
+    "tags": ["outdoor", "camping", "furniture"],
+    "image": "campchair.jpg",
+    "price": "$28.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 173,
+    "name": "Wall Decals",
+    "description": "Removable vinyl wall stickers for kids' room.",
+    "tags": ["home decor", "kids", "wall art"],
+    "image": "decals.jpg",
+    "price": "$12.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 174,
+    "name": "Micro SD Card",
+    "description": "128GB Micro SD memory card with adapter.",
+    "tags": ["storage", "electronics", "mobile"],
+    "image": "sdcard.jpg",
+    "price": "$21.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 175,
+    "name": "Clay Mask",
+    "description": "Detoxifying clay mask for face.",
+    "tags": ["skincare", "beauty", "masks"],
+    "image": "claymask.jpg",
+    "price": "$19.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 176,
+    "name": "Slippers",
+    "description": "Cozy memory foam house slippe$",
+    "tags": ["footwear", "home", "comfort"],
+    "image": "slippe$jpg",
+    "price": "$18.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 177,
+    "name": "Glass Food Storage",
+    "description": "Glass containers with locking lids.",
+    "tags": ["kitchen", "storage", "meal prep"],
+    "image": "glasscont.jpg",
+    "price": "$35.99",
+    "online_store": "Temu"
+  },
+  {
+    "id": 178,
+    "name": "Drawing Tablet",
+    "description": "Graphic drawing tablet with stylus.",
+    "tags": ["electronics", "art supplies", "digital"],
+    "image": "drawtablet.jpg",
+    "price": "$70.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 179,
+    "name": "Laundry Basket",
+    "description": "Collapsible laundry hamper basket.",
+    "tags": ["home", "laundry", "storage"],
+    "image": "laundrybasket.jpg",
+    "price": "$20.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 180,
+    "name": "Puzzle Mat",
+    "description": "Roll-up mat for jigsaw puzzles.",
+    "tags": ["toys", "puzzles", "accessories"],
+    "image": "puzzlemat.jpg",
+    "price": "$16.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 181,
+    "name": "Smart Plug",
+    "description": "WiFi smart plug compatible with Alexa/Google.",
+    "tags": ["smart home", "electronics", "automation"],
+    "image": "smartplug.jpg",
+    "price": "$12.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 182,
+    "name": "Cat Scratcher Post",
+    "description": "Sisal scratching post for cats.",
+    "tags": ["pet supplies", "cat", "furniture"],
+    "image": "scratcher.jpg",
+    "price": "$29.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 183,
+    "name": "Perfume/Cologne",
+    "description": "Eau de toilette spray.",
+    "tags": ["fragrance", "beauty", "personal care"],
+    "image": "perfume.jpg",
+    "price": "$50.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 184,
+    "name": "Immersion Blender",
+    "description": "Handheld stick blender for soups/smoothies.",
+    "tags": ["kitchen", "appliance", "blender"],
+    "image": "immersionblender.jpg",
+    "price": "$34.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 185,
+    "name": "Night Light",
+    "description": "Plug-in LED night light for kids/hallway.",
+    "tags": ["lighting", "home", "kids"],
+    "image": "nightlight.jpg",
+    "price": "$9.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 186,
+    "name": "Stapler",
+    "description": "Desktop stapler for office use.",
+    "tags": ["office", "supplies", "tools"],
+    "image": "stapler.jpg",
+    "price": "$10.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 187,
+    "name": "Flashlight",
+    "description": "Tactical LED flashlight (water-resistant).",
+    "tags": ["tools", "outdoor", "emergency"],
+    "image": "flashlight.jpg",
+    "price": "$18.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 188,
+    "name": "Coasters",
+    "description": "Set of absorbent stone coaste$",
+    "tags": ["home decor", "kitchen", "drinkware"],
+    "image": "coaste$jpg",
+    "price": "$13.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 189,
+    "name": "TV Wall Mount",
+    "description": "Tilting wall mount bracket for TVs.",
+    "tags": ["electronics", "tv", "accessories"],
+    "image": "tvmount.jpg",
+    "price": "$27.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 190,
+    "name": "Foam Roller",
+    "description": "High-density foam roller for muscle massage.",
+    "tags": ["fitness", "recovery", "massage"],
+    "image": "foamroller.jpg",
+    "price": "$21.50",
+    "online_store": "Temu"
+  },
+  {
+    "id": 191,
+    "name": "Rain Jacket",
+    "description": "Lightweight waterproof rain jacket.",
+    "tags": ["fashion", "apparel", "outdoor"],
+    "image": "rainjacket.jpg",
+    "price": "$48.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 192,
+    "name": "Waffle Maker",
+    "description": "Classic round waffle maker.",
+    "tags": ["kitchen", "appliance", "breakfast"],
+    "image": "wafflemaker.jpg",
+    "price": "$30.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 193,
+    "name": "Lip Balm Set",
+    "description": "Pack of moisturizing lip balms.",
+    "tags": ["beauty", "skincare", "lips"],
+    "image": "lipbalm.jpg",
+    "price": "$9.99",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 194,
+    "name": "Cable Management Box",
+    "description": "Box organizer for cords and power strips.",
+    "tags": ["office", "electronics", "organization"],
+    "image": "cablebox.jpg",
+    "price": "$17.00",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 195,
+    "name": "Educational Poster Set",
+    "description": "Learning posters for toddlers (alphabet, numbers).",
+    "tags": ["kids", "education", "toys"],
+    "image": "poste$jpg",
+    "price": "$15.95",
+    "online_store": "Temu"
+  },
+  {
+    "id": 196,
+    "name": "Smart Light Bulb",
+    "description": "Color changing WiFi LED light bulb.",
+    "tags": ["smart home", "lighting", "electronics"],
+    "image": "smartbulb.jpg",
+    "price": "$14.99",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 197,
+    "name": "Picnic Blanket",
+    "description": "Waterproof foldable blanket for outdoor picnics.",
+    "tags": ["outdoor", "picnic", "camping"],
+    "image": "picnicblanket.jpg",
+    "price": "$25.00",
+    "online_store": "Temu"
+  },
+  {
+    "id": 198,
+    "name": "Tie Rack",
+    "description": "Motorized rotating tie rack organizer.",
+    "tags": ["fashion", "accessories", "storage"],
+    "image": "tierack.jpg",
+    "price": "$22.00",
+    "online_store": "Various Shopify Stores"
+  },
+  {
+    "id": 199,
+    "name": "Muffin Pan",
+    "description": "Non-stick 12-cup muffin/cupcake pan.",
+    "tags": ["kitchen", "baking", "cookware"],
+    "image": "muffinpan.jpg",
+    "price": "$14.50",
+    "online_store": "Daraz.pk"
+  },
+  {
+    "id": 200,
+    "name": "Hand Cream",
+    "description": "Moisturizing hand cream for dry hands.",
+    "tags": ["skincare", "beauty", "personal care"],
+    "image": "handcream.jpg",
+    "price": "$8.00",
+    "online_store": "Temu"
+  }
+]
